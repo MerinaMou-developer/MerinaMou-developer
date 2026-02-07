@@ -48,12 +48,7 @@
 
 ---
 
-# 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MerinaMou-developer&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MerinaMou-developer&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
+# 📊 GitHub Stats: ![](https://github-readme-stats.vercel.app/api?username=MerinaMou-developer&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false)<br/> ![](https://nirzak-streak-stats.vercel.app/?user=MerinaMou-developer&theme=aura_dark&hide_border=false)<br/> ![](https://github-readme-stats.vercel.app/api/top-langs/?username=MerinaMou-developer&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
