@@ -17,7 +17,9 @@
 ## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-MerinaRahamanMou-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/merina-rahaman-mou/)
 [![Email](https://img.shields.io/badge/Email-merinamou3@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:merinamou3@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-01721459929-25D366?logo=whatsapp&logoColor=white)](tel:+8801721459929)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?logo=vercel&logoColor=white)](https://merina-portfolio.vercel.app/)
+
 
 
 ---
